@@ -1,0 +1,11 @@
+[[adoptions]]
+scope = "plataforma"
+version = "1.0.0"
+every_minutes = 60
+min_pending = 1
+
+[[adoptions]]
+scope = "dados"
+version = "1.0.0"
+every_minutes = 120
+min_pending = 2
