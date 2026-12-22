@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Skills e Playbooks" id="playbooks">
+    <mxGraphModel dx="1200" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="652" background="#F3F7F7">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="" style="rounded=0;fillColor=#172C36;strokeColor=none;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="0" y="0" width="1200" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Skills e Playbooks" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=34;fontStyle=1;fontColor=#FFFFFF;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="21" width="1110" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="description" value="Reutilizar a mesma Skill com cadência e limite de pendências próprios de cada equipe" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#C6DCDD;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="72" width="1110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="procedure" value="&lt;b&gt;Skill compartilhada&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E80&quot;&gt;migration-status v1.0.0&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#E5EFFA;strokeColor=#A9C2DF;fontColor=#224870;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="36" y="148" width="329" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="platform" value="&lt;b&gt;Equipe Plataforma&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#41606C&quot;&gt;A cada 60 min&lt;br&gt;a partir de 1 pendência&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#CBDADB;fontColor=#172C36;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="435" y="148" width="329" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="data" value="&lt;b&gt;Equipe Dados&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#41606C&quot;&gt;A cada 120 min&lt;br&gt;a partir de 2 pendências&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#CBDADB;fontColor=#172C36;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="835" y="148" width="329" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="slot" value="&lt;b&gt;Preparar execução&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#D4F3EA&quot;&gt;Validar versão&lt;br&gt;e calcular janela&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#08685F;strokeColor=#08685F;fontColor=#FFFFFF;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="36" y="330" width="220" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="count" value="&lt;b&gt;Ler Goal da equipe&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#41606C&quot;&gt;Contar critérios pendentes&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#CBDADB;fontColor=#172C36;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="310" y="330" width="230" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="record" value="&lt;b&gt;Gravar execução&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E80&quot;&gt;Chave por escopo, Skill e janela&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#E5EFFA;strokeColor=#A9C2DF;fontColor=#224870;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="595" y="330" width="278" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="decision" value="&lt;b&gt;Entregar resumo?&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#795721&quot;&gt;Execução nova e limite atingido&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFF1DB;strokeColor=#E3BD7C;fontColor=#70450D;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="928" y="330" width="236" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="summary" value="&lt;b&gt;Gerar resumo&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E54&quot;&gt;Pendências do objetivo&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#DBF2E9;strokeColor=#A8D7C8;fontColor=#125747;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="595" y="517" width="278" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="silent" value="&lt;b&gt;Silêncio&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#49636D&quot;&gt;Retorna null na CLI&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#E8EEF0;strokeColor=#C3D0D4;fontColor=#324C58;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="928" y="517" width="236" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="procedure" target="slot">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200.5" y="275" />
+              <mxPoint x="146" y="275" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-2" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="platform" target="slot">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="599.5" y="275" />
+              <mxPoint x="146" y="275" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-3" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="data" target="slot">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="999.5" y="275" />
+              <mxPoint x="146" y="275" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-4" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="slot" target="count">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="count" target="record">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="record" target="decision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.25;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="decision" target="summary">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="987" y="466" />
+              <mxPoint x="734" y="466" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-8" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.75;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="decision" target="silent">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1105" y="466" />
+              <mxPoint x="1046" y="466" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-1" value="Uma adoção é carregada a cada execução" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#41606C;fontStyle=0;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="563" y="284" width="613" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="label-2" value="Sim" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="720.0" y="440" width="280" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label-3" value="Não" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="948.0" y="477" width="280" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label-4" value="Mesmo sem resumo, a execução ocupa a janela." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="543" width="1140" height="19" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

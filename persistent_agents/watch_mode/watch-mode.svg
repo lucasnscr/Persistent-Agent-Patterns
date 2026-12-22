@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Watch Mode</title>
+  <desc id="description">Classificar eventos autorizados e acompanhar apenas o que merece uma nova ação</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" viewBox="0 0 8 8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4L0 8Z" fill="#557581" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="700" fill="#F3F7F7" />
+  <rect x="0" y="0" width="1200" height="108" fill="#172C36" />
+  <text x="36" y="59" font-size="34" fill="#FFFFFF" text-anchor="start" font-weight="700">Watch Mode</text>
+  <text x="36" y="88" font-size="17" fill="#C6DCDD" text-anchor="start" font-weight="400">Classificar eventos autorizados e acompanhar apenas o que merece uma nova ação</text>
+  <polyline points="236,198 284,198" fill="none" stroke="#557581" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <polyline points="502,198 550,198" fill="none" stroke="#557581" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <polyline points="768,198 816,198" fill="none" stroke="#557581" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <polyline points="393,240 393,290" fill="none" stroke="#557581" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <polyline points="903,240 903,265 719,265 719,290" fill="none" stroke="#557581" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <polyline points="1048,240 1048,290" fill="none" stroke="#557581" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <polyline points="719,348 719,392 165,392 165,438" fill="none" stroke="#557581" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <polyline points="719,348 719,392 455,392 455,438" fill="none" stroke="#557581" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <polyline points="719,348 719,392 745,392 745,438" fill="none" stroke="#557581" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <polyline points="719,348 719,392 1035,392 1035,438" fill="none" stroke="#557581" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <polyline points="1035,516 1035,580" fill="none" stroke="#557581" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <rect x="36" y="156" width="200" height="84" rx="12" fill="#FFFFFF" stroke="#CBDADB" stroke-width="1.4" />
+  <text x="136.0" y="196.0" font-size="19" fill="#172C36" text-anchor="middle" font-weight="700">Evento recebido</text>
+  <text x="136.0" y="216.0" font-size="15" fill="#41606C" text-anchor="middle" font-weight="400">ID, escopo, repo e tipo</text>
+  <rect x="284" y="156" width="218" height="84" rx="12" fill="#FFF1DB" stroke="#E3BD7C" stroke-width="1.4" />
+  <text x="393.0" y="196.0" font-size="19" fill="#70450D" text-anchor="middle" font-weight="700">Repo permitido?</text>
+  <text x="393.0" y="216.0" font-size="15" fill="#795721" text-anchor="middle" font-weight="400">Filtrar pela lista autorizada</text>
+  <rect x="550" y="156" width="218" height="84" rx="12" fill="#08685F" stroke="#08685F" stroke-width="1.4" />
+  <text x="659.0" y="196.0" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="700">Classificar tipo</text>
+  <text x="659.0" y="216.0" font-size="15" fill="#D4F3EA" text-anchor="middle" font-weight="400">Encontrar a ação prevista</text>
+  <rect x="816" y="156" width="348" height="84" rx="12" fill="#E5EFFA" stroke="#A9C2DF" stroke-width="1.4" />
+  <text x="990.0" y="196.0" font-size="19" fill="#224870" text-anchor="middle" font-weight="700">Registrar evento no SQLite</text>
+  <text x="990.0" y="216.0" font-size="15" fill="#335E80" text-anchor="middle" font-weight="400">Chave única por escopo e ID</text>
+  <rect x="284" y="290" width="218" height="58" rx="12" fill="#E8EEF0" stroke="#C3D0D4" stroke-width="1.4" />
+  <text x="393.0" y="317.0" font-size="19" fill="#324C58" text-anchor="middle" font-weight="700">Ignorar</text>
+  <text x="393.0" y="337.0" font-size="15" fill="#49636D" text-anchor="middle" font-weight="400">Fora do escopo</text>
+  <rect x="579" y="290" width="280" height="58" rx="12" fill="#08685F" stroke="#08685F" stroke-width="1.4" />
+  <text x="719.0" y="317.0" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="700">Evento novo</text>
+  <text x="719.0" y="337.0" font-size="15" fill="#D4F3EA" text-anchor="middle" font-weight="400">Entregar decisão registrada</text>
+  <rect x="932" y="290" width="232" height="58" rx="12" fill="#E8EEF0" stroke="#C3D0D4" stroke-width="1.4" />
+  <text x="1048.0" y="317.0" font-size="19" fill="#324C58" text-anchor="middle" font-weight="700">Ignorar</text>
+  <text x="1048.0" y="337.0" font-size="15" fill="#49636D" text-anchor="middle" font-weight="400">Entrega duplicada</text>
+  <rect x="36" y="438" width="258" height="78" rx="12" fill="#E8EEF0" stroke="#C3D0D4" stroke-width="1.4" />
+  <text x="165.0" y="475.0" font-size="19" fill="#324C58" text-anchor="middle" font-weight="700">Ignorar</text>
+  <text x="165.0" y="495.0" font-size="15" fill="#49636D" text-anchor="middle" font-weight="400">Evento sem regra</text>
+  <rect x="326" y="438" width="258" height="78" rx="12" fill="#DBF2E9" stroke="#A8D7C8" stroke-width="1.4" />
+  <text x="455.0" y="475.0" font-size="19" fill="#125747" text-anchor="middle" font-weight="700">Responder</text>
+  <text x="455.0" y="495.0" font-size="15" fill="#335E54" text-anchor="middle" font-weight="400">Revisão aprovada</text>
+  <rect x="616" y="438" width="258" height="78" rx="12" fill="#DBF2E9" stroke="#A8D7C8" stroke-width="1.4" />
+  <text x="745.0" y="475.0" font-size="19" fill="#125747" text-anchor="middle" font-weight="700">Investigar</text>
+  <text x="745.0" y="495.0" font-size="15" fill="#335E54" text-anchor="middle" font-weight="400">Falha no CI</text>
+  <rect x="906" y="438" width="258" height="78" rx="12" fill="#DBF2E9" stroke="#A8D7C8" stroke-width="1.4" />
+  <text x="1035.0" y="475.0" font-size="19" fill="#125747" text-anchor="middle" font-weight="700">Acompanhar</text>
+  <text x="1035.0" y="495.0" font-size="15" fill="#335E54" text-anchor="middle" font-weight="400">Deploy em homologação</text>
+  <rect x="906" y="580" width="258" height="84" rx="12" fill="#E5EFFA" stroke="#A9C2DF" stroke-width="1.4" />
+  <text x="1035.0" y="611.0" font-size="19" fill="#224870" text-anchor="middle" font-weight="700">Reavaliar ao vencer</text>
+  <text x="1035.0" y="631.0" font-size="15" fill="#335E80" text-anchor="middle" font-weight="400">Consulta a fonte após 15 min</text>
+  <text x="1035.0" y="651.0" font-size="15" fill="#335E80" text-anchor="middle" font-weight="400">e consome o agendamento</text>
+  <text x="526" y="187" font-size="14" fill="#07675D" text-anchor="middle" font-weight="700">Sim</text>
+  <text x="407" y="269" font-size="14" fill="#07675D" text-anchor="start" font-weight="700">Não</text>
+  <text x="36" y="562" font-size="16" fill="#07675D" text-anchor="start" font-weight="700">Ações retornadas pela demo</text>
+  <text x="36" y="590" font-size="15" fill="#41606C" text-anchor="start" font-weight="400">A CLI imprime a decisão. O acompanhamento lê a fonte simulada.</text>
+</svg>

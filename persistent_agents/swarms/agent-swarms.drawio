@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Agent Swarms" id="agent-swarms">
+    <mxGraphModel dx="1200" dy="729" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="729" background="#F3F7F7">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="" style="rounded=0;fillColor=#172C36;strokeColor=none;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="0" y="0" width="1200" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Agent Swarms" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=34;fontStyle=1;fontColor=#FFFFFF;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="21" width="1110" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="description" value="Delegar tarefas independentes e preservar a interação com o usuário durante a coleta" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#C6DCDD;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="72" width="1110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="lead" value="&lt;b&gt;Lead Agent&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#D4F3EA&quot;&gt;Delimita os trabalhos&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#08685F;strokeColor=#08685F;fontColor=#FFFFFF;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="36" y="167" width="251" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="&lt;b&gt;Iniciar coleta assíncrona&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#41606C&quot;&gt;Retorna a tarefa pendente&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#CBDADB;fontColor=#172C36;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="410" y="167" width="300" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="status" value="&lt;b&gt;Responder sobre o status&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E54&quot;&gt;O líder continua disponível&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#DBF2E9;strokeColor=#A8D7C8;fontColor=#125747;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="867" y="167" width="297" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="semaphore" value="&lt;b&gt;Limitar concorrência&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E80&quot;&gt;Semáforo local com 2 vagas&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#E5EFFA;strokeColor=#A9C2DF;fontColor=#224870;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="410" y="320" width="300" height="77" as="geometry" />
+        </mxCell>
+        <mxCell id="researcher" value="&lt;b&gt;Researcher&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#41606C&quot;&gt;Pergunta delimitada e repositório&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#CBDADB;fontColor=#172C36;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="36" y="469" width="304" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="reviewer" value="&lt;b&gt;Reviewer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#41606C&quot;&gt;Artefato e critérios de revisão&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#CBDADB;fontColor=#172C36;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="408" y="469" width="304" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="clone" value="&lt;b&gt;Clone&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#41606C&quot;&gt;Snapshot da conversa&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#CBDADB;fontColor=#172C36;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="780" y="469" width="304" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="collector" value="&lt;b&gt;Coletar resultados individuais&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E80&quot;&gt;Evidência, erro ou timeout&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#E5EFFA;strokeColor=#A9C2DF;fontColor=#224870;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="410" y="611" width="300" height="79" as="geometry" />
+        </mxCell>
+        <mxCell id="return" value="&lt;b&gt;Devolver resultados ao líder&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E54&quot;&gt;Preserva os sucessos parciais&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#DBF2E9;strokeColor=#A8D7C8;fontColor=#125747;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="867" y="611" width="297" height="79" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="lead" target="start">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="lead" target="status">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="161.5" y="135" />
+              <mxPoint x="1015.5" y="135" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-3" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="start" target="semaphore">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="semaphore" target="researcher">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="432" />
+              <mxPoint x="188" y="432" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-5" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="researcher" target="collector">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="188" y="578" />
+              <mxPoint x="560" y="578" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-6" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="semaphore" target="reviewer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="reviewer" target="collector">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="semaphore" target="clone">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="432" />
+              <mxPoint x="932" y="432" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-9" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="clone" target="collector">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="932" y="578" />
+              <mxPoint x="560" y="578" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-10" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="collector" target="return">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label-1" value="Timeout começa ao adquirir vaga." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="638" width="1140" height="19" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

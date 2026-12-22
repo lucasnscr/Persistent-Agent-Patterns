@@ -4,20 +4,24 @@ Seis padrões de arquitetura para agentes que acompanham um objetivo entre execu
 
 A organização segue o [Resilience Patterns](https://github.com/lucasnscr/Resilience-Patterns). Os padrões vêm de [Patterns for building persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents), de Nathan Drezner, publicado pela LangChain.
 
-## Executar
+## Guias dos padrões
 
-Requer Python 3.11 ou superior. Os exemplos usam a biblioteca padrão, um relógio simulado e evidências sintéticas. Todos os comandos rodam na raiz do repositório, sem configuração de credenciais ou instalação de pacotes.
+Cada guia explica o problema, o fluxo da solução, quando aplicar o padrão e o que observar na demo. Os diagramas aparecem no GitHub. Os arquivos `.drawio` têm caixas, textos e conexões editáveis.
 
-| Padrão | O que observar | Comando |
-| --- | --- | --- |
-| [Watch Mode](persistent_agents/watch_mode) | Filtra eventos, ignora duplicatas e reavalia um deploy após 15 minutos | `python3 -m persistent_agents watch-mode` |
-| [Goals](persistent_agents/goals) | Registra escopo e critérios verificáveis. Permite pausar, retomar ou abandonar | `python3 -m persistent_agents goals` |
-| [Skills e Playbooks](persistent_agents/playbooks) | Reutiliza um `SKILL.md` versionado com cadência e preferências por equipe | `python3 -m persistent_agents playbooks` |
-| [Heartbeat](persistent_agents/heartbeat) | Reconcilia objetivos vencidos do escopo e fica em silêncio sem mudança | `python3 -m persistent_agents heartbeat` |
-| [Dreaming](persistent_agents/dreaming) | Consolida observações confirmadas e mantém contradições no buffer | `python3 -m persistent_agents dreaming` |
-| [Agent Swarms](persistent_agents/swarms) | Delega a researcher, reviewer e clone com limite de paralelismo e timeout | `python3 -m persistent_agents swarms` |
+| Guia | Pergunta que o padrão responde | Demo | Diagrama editável |
+| --- | --- | --- | --- |
+| [Watch Mode](persistent_agents/watch_mode) | Quais eventos pedem resposta, investigação ou acompanhamento? | `python3 -m persistent_agents watch-mode` | [`.drawio`](persistent_agents/watch_mode/watch-mode.drawio) |
+| [Goals](persistent_agents/goals) | Como retomar um objetivo e comprovar sua conclusão? | `python3 -m persistent_agents goals` | [`.drawio`](persistent_agents/goals/goals.drawio) |
+| [Skills e Playbooks](persistent_agents/playbooks) | Como compartilhar um procedimento com cadências e preferências por equipe? | `python3 -m persistent_agents playbooks` | [`.drawio`](persistent_agents/playbooks/playbooks.drawio) |
+| [Heartbeat](persistent_agents/heartbeat) | Como corrigir pendências quando um evento se atrasa ou se perde? | `python3 -m persistent_agents heartbeat` | [`.drawio`](persistent_agents/heartbeat/heartbeat.drawio) |
+| [Dreaming](persistent_agents/dreaming) | Como transformar observações confirmadas em memória confiável? | `python3 -m persistent_agents dreaming` | [`.drawio`](persistent_agents/dreaming/dreaming.drawio) |
+| [Agent Swarms](persistent_agents/swarms) | Como distribuir trabalho e continuar atendendo enquanto ele roda? | `python3 -m persistent_agents swarms` | [`.drawio`](persistent_agents/swarms/agent-swarms.drawio) |
+
+Para editar um diagrama, baixe o `.drawio` e abra no [editor do draw.io](https://app.diagrams.net/) por **File → Open From → Device**. Ao atualizar o desenho, exporte a prévia SVG ao lado do arquivo editável para que ela continue refletindo o fluxo.
 
 ## Migração Java 25 de ponta a ponta
+
+Requer Python 3.11 ou superior. As demos usam a biblioteca padrão, um relógio simulado e evidências sintéticas. Execute os comandos na raiz do repositório.
 
 Use os comandos em ordem. Cada chamada abre um processo novo e lê o mesmo arquivo.
 

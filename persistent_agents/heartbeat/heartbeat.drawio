@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Heartbeat" id="heartbeat">
+    <mxGraphModel dx="1200" dy="658" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="658" background="#F3F7F7">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="" style="rounded=0;fillColor=#172C36;strokeColor=none;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="0" y="0" width="1200" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Heartbeat" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=34;fontStyle=1;fontColor=#FFFFFF;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="21" width="1110" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="description" value="Reconciliar o objetivo com as fontes de evidência a cada checagem que vencer" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#C6DCDD;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="72" width="1110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="tick" value="&lt;b&gt;Tick do escopo&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#D4F3EA&quot;&gt;Disparo simulado na CLI&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#08685F;strokeColor=#08685F;fontColor=#FFFFFF;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="36" y="160" width="194" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="filter" value="&lt;b&gt;Buscar Goals&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E80&quot;&gt;Ativos com próxima&lt;br&gt;checagem vencida&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#E5EFFA;strokeColor=#A9C2DF;fontColor=#224870;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="274" y="160" width="227" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="observe" value="&lt;b&gt;Consultar fonte&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#41606C&quot;&gt;Por repositório e critério&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#CBDADB;fontColor=#172C36;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="546" y="160" width="262" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="save" value="&lt;b&gt;Atualizar evidências&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E80&quot;&gt;Evidência ausente volta a ser pendência&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#E5EFFA;strokeColor=#A9C2DF;fontColor=#224870;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="852" y="160" width="312" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="choice" value="&lt;b&gt;Todos com evidência?&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#795721&quot;&gt;Avaliar critérios do objetivo&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFF1DB;strokeColor=#E3BD7C;fontColor=#70450D;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="872" y="326" width="292" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="done" value="&lt;b&gt;Concluir&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E54&quot;&gt;Estado completed&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#DBF2E9;strokeColor=#A8D7C8;fontColor=#125747;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="600" y="326" width="200" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="active" value="&lt;b&gt;Manter objetivo ativo&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E80&quot;&gt;Próximo check = agora + intervalo&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#E5EFFA;strokeColor=#A9C2DF;fontColor=#224870;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="872" y="478" width="292" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="next" value="&lt;b&gt;Aguardar o próximo tick&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#49636D&quot;&gt;A próxima execução seleciona o que estiver vencido&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#E8EEF0;strokeColor=#C3D0D4;fontColor=#324C58;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="36" y="478" width="470" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="tick" target="filter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="filter" target="observe">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="observe" target="save">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="save" target="choice">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1008" y="286" />
+              <mxPoint x="1018" y="286" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-5" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="choice" target="done">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="choice" target="active">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="active" target="next">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="next" target="tick">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="18" y="519" />
+              <mxPoint x="18" y="205" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-1" value="Sim" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="696.0" y="340" width="280" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label-2" value="Não" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="1041" y="434" width="135" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label-3" value="Saída do ciclo" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="337" width="1140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="label-4" value="Relata mudanças ou conclusão. Sem novidades, retorna quiet." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#41606C;fontStyle=0;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="367" width="1140" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="label-5" value="O webhook acelera a reação. O tick cobre atrasos e mudanças no estado observado." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="599" width="1140" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

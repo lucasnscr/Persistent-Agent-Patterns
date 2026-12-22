@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Goals" id="goals">
+    <mxGraphModel dx="1200" dy="603" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="603" background="#F3F7F7">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="" style="rounded=0;fillColor=#172C36;strokeColor=none;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="0" y="0" width="1200" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Goals" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=34;fontStyle=1;fontColor=#FFFFFF;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="21" width="1110" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="description" value="Guardar o resultado esperado e fechar o objetivo só depois de verificar os critérios" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#C6DCDD;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="72" width="1110" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="register" value="&lt;b&gt;Registrar Goal&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#41606C&quot;&gt;Resultado e critérios&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#CBDADB;fontColor=#172C36;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="36" y="220" width="182" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="active" value="&lt;b&gt;Ativo&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#D4F3EA&quot;&gt;Aguardar próximo check&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#08685F;strokeColor=#08685F;fontColor=#FFFFFF;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="280" y="220" width="190" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="done" value="&lt;b&gt;Concluído&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E54&quot;&gt;6 de 6 evidências&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#DBF2E9;strokeColor=#A8D7C8;fontColor=#125747;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="570" y="220" width="197" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="paused" value="&lt;b&gt;Pausado&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#795721&quot;&gt;Retomada por decisão&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFF1DB;strokeColor=#E3BD7C;fontColor=#70450D;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="280" y="408" width="190" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="abandoned" value="&lt;b&gt;Abandonado&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#49636D&quot;&gt;Encerrado por decisão&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#E8EEF0;strokeColor=#C3D0D4;fontColor=#324C58;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="570" y="408" width="197" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ci" value="&lt;b&gt;CI em Java 25&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E80&quot;&gt;Referência da execução registrada&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#E5EFFA;strokeColor=#A9C2DF;fontColor=#224870;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="805" y="182" width="359" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="review" value="&lt;b&gt;Revisão humana&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#335E80&quot;&gt;Referência de aprovação registrada&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#E5EFFA;strokeColor=#A9C2DF;fontColor=#224870;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="805" y="276" width="359" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="staging" value="&lt;b&gt;Homologação&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:15px;color:#795721&quot;&gt;Evidência ainda pendente&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontFamily=Arial;fontSize=19;strokeWidth=1.4;fillColor=#FFF1DB;strokeColor=#E3BD7C;fontColor=#70450D;" parent="1" vertex="1" connectable="1">
+          <mxGeometry x="805" y="370" width="359" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="register" target="active">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="active" target="done">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.21;exitY=1;exitPerimeter=0;entryX=0.21;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="active" target="paused">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.7;exitY=0;exitPerimeter=0;entryX=0.7;entryY=1;entryPerimeter=0;" edge="1" parent="1" source="paused" target="active">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=0.92;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="active" target="abandoned">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="454.8" y="330" />
+              <mxPoint x="668.5" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-6" style="noEdgeStyle=1;rounded=0;html=0;endArrow=block;endFill=1;endSize=7;strokeColor=#557581;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="paused" target="abandoned">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label-1" value="Estados do objetivo" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="136" width="1140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="label-2" value="Evidências em orders-api" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="805" y="136" width="371" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="label-3" value="Heartbeat confirma" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="380.0" y="192" width="280" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="label-4" value="Pausar" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="262" y="361" width="914" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="label-5" value="Retomar" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="421" y="361" width="755" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="label-6" value="Abandonar" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="566" y="341" width="610" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="label-7" value="Abandonar" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="380.0" y="418" width="280" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="label-8" value="Após review, 5 de 6 evidências no total" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#41606C;fontStyle=0;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="805" y="465" width="371" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="label-9" value="O objetivo continua ativo até a homologação." style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#07675D;fontStyle=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="36" y="534" width="1140" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
