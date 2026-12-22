@@ -10,14 +10,14 @@ Cada guia explica o problema, o fluxo da solução, quando aplicar o padrão e o
 
 | Guia | Pergunta que o padrão responde | Demo | Diagrama editável |
 | --- | --- | --- | --- |
-| [Watch Mode](persistent_agents/watch_mode) | Quais eventos pedem resposta, investigação ou acompanhamento? | `python3 -m persistent_agents watch-mode` | [`.drawio`](persistent_agents/watch_mode/watch-mode.drawio) |
-| [Goals](persistent_agents/goals) | Como retomar um objetivo e comprovar sua conclusão? | `python3 -m persistent_agents goals` | [`.drawio`](persistent_agents/goals/goals.drawio) |
-| [Skills e Playbooks](persistent_agents/playbooks) | Como compartilhar um procedimento com cadências e preferências por equipe? | `python3 -m persistent_agents playbooks` | [`.drawio`](persistent_agents/playbooks/playbooks.drawio) |
-| [Heartbeat](persistent_agents/heartbeat) | Como corrigir pendências quando um evento se atrasa ou se perde? | `python3 -m persistent_agents heartbeat` | [`.drawio`](persistent_agents/heartbeat/heartbeat.drawio) |
-| [Dreaming](persistent_agents/dreaming) | Como transformar observações confirmadas em memória confiável? | `python3 -m persistent_agents dreaming` | [`.drawio`](persistent_agents/dreaming/dreaming.drawio) |
-| [Agent Swarms](persistent_agents/swarms) | Como distribuir trabalho e continuar atendendo enquanto ele roda? | `python3 -m persistent_agents swarms` | [`.drawio`](persistent_agents/swarms/agent-swarms.drawio) |
+| [Watch Mode](persistent_agents/watch_mode) | Quais eventos pedem resposta, investigação ou acompanhamento? | `python3 -m persistent_agents watch-mode` | [Abrir no draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Flucasnscr%2FPersistent-Agent-Patterns%2Fmain%2Fpersistent_agents%2Fwatch_mode%2Fwatch-mode.drawio) |
+| [Goals](persistent_agents/goals) | Como retomar um objetivo e comprovar sua conclusão? | `python3 -m persistent_agents goals` | [Abrir no draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Flucasnscr%2FPersistent-Agent-Patterns%2Fmain%2Fpersistent_agents%2Fgoals%2Fgoals.drawio) |
+| [Skills e Playbooks](persistent_agents/playbooks) | Como compartilhar um procedimento com cadências e preferências por equipe? | `python3 -m persistent_agents playbooks` | [Abrir no draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Flucasnscr%2FPersistent-Agent-Patterns%2Fmain%2Fpersistent_agents%2Fplaybooks%2Fplaybooks.drawio) |
+| [Heartbeat](persistent_agents/heartbeat) | Como corrigir pendências quando um evento se atrasa ou se perde? | `python3 -m persistent_agents heartbeat` | [Abrir no draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Flucasnscr%2FPersistent-Agent-Patterns%2Fmain%2Fpersistent_agents%2Fheartbeat%2Fheartbeat.drawio) |
+| [Dreaming](persistent_agents/dreaming) | Como transformar observações confirmadas em memória confiável? | `python3 -m persistent_agents dreaming` | [Abrir no draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Flucasnscr%2FPersistent-Agent-Patterns%2Fmain%2Fpersistent_agents%2Fdreaming%2Fdreaming.drawio) |
+| [Agent Swarms](persistent_agents/swarms) | Como distribuir trabalho e continuar atendendo enquanto ele roda? | `python3 -m persistent_agents swarms` | [Abrir no draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Flucasnscr%2FPersistent-Agent-Patterns%2Fmain%2Fpersistent_agents%2Fswarms%2Fagent-swarms.drawio) |
 
-Para editar um diagrama, baixe o `.drawio` e abra no [editor do draw.io](https://app.diagrams.net/) por **File → Open From → Device**. Ao atualizar o desenho, exporte a prévia SVG ao lado do arquivo editável para que ela continue refletindo o fluxo.
+Abra o diagrama no editor pela tabela. Para editar offline, baixe o `.drawio` pelo guia e abra por **File → Open From → Device**. Ao atualizar o desenho, exporte a prévia SVG ao lado do arquivo editável para que ela continue refletindo o fluxo.
 
 ## Migração Java 25 de ponta a ponta
 
