@@ -10,6 +10,8 @@ Essa é a ideia de um **agente persistente**. O processo pode parar enquanto agu
 
 Nathan Drezner, da LangChain, apresentou seis padrões para construir esse comportamento em 19 de dezembro de 2026. A seguir, uso uma migração fictícia para Java 25 como fio condutor e proponho uma arquitetura de referência para uma AI Factory em ambiente financeiro, no contexto de uma plataforma como a B3. [Patterns for building persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents)
 
+Os seis exemplos e a demonstração integrada estão no repositório público [Persistent Agent Patterns](https://github.com/lucasnscr/Persistent-Agent-Patterns).
+
 ## 1. Watch Mode observa eventos e decide quando agir
 
 Um agente que precisa ser mencionado pode perder o momento de ajudar. No Watch Mode, ele recebe eventos autorizados e decide se vale intervir. Imagine um pipeline da migração falhando logo depois da mudança de versão. O agente pode classificar a falha para investigação. Quando chega a aprovação humana, pode registrar a mudança. Após um deploy, pode agendar uma verificação na conversa ou fluxo original.
@@ -76,7 +78,5 @@ python3 -m persistent_agents migration --db "$demo_dir/state.sqlite3" status
 ```
 
 O primeiro `status` mostra o objetivo ativo. O segundo mostra a conclusão com as seis referências de evidência, três por serviço. É esse rastro que permite à equipe verificar se o agente entregou o resultado que ela pediu.
-
-[Persistent Agent Patterns, laboratório no GitHub com acesso restrito](https://github.com/lucasnscr/Persistent-Agent-Patterns)
 
 [Resilience Patterns, referência para a organização dos exemplos](https://github.com/lucasnscr/Resilience-Patterns)
